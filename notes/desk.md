@@ -14,4 +14,4 @@ I worked on the checks that match a payment link to the buyer’s selection, amo
 
 I also worked on RavDesk’s own subscription billing in CNY, USD, EUR and HKD. Checkout checks the price the team saw against the current price for its plan and billing cycle. Billing emails and PDF receipts carry the currency through to the final record.
 
-[← Ezra Tam](https://github.com/tamseno)
+[← Ezra Tam](../README.md)

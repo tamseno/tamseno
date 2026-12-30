@@ -16,4 +16,4 @@ RavPay saves the successful payment and the notification it needs to send in one
 
 I added regression tests for two cases. Concurrent retries of the same refund must reserve the money only once. Rounding a partial refund must preserve the remaining balance.
 
-[← Ezra Tam](https://github.com/tamseno)
+[← Ezra Tam](../README.md)
