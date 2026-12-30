@@ -11,14 +11,14 @@
     <source media="(prefers-color-scheme: dark)" srcset="./assets/gateway-b8867f1e-dark.svg">
     <img width="100%" src="./assets/gateway-3bb5310e-light.svg" alt="AllinRouter — AI model routing, usage metering and billing.">
   </picture><br>
-  <a href="./notes/desk.md"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/desk-f0e39710-dark.svg">
-    <img width="100%" src="./assets/desk-6e8346ad-light.svg" alt="RavDesk — WhatsApp CRM for international sales teams. Read the engineering note.">
-  </picture></a><br>
-  <a href="./notes/ravpay.md"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ravpay-3fe59168-dark.svg">
-    <img width="100%" src="./assets/ravpay-fe0fd936-light.svg" alt="RavPay — Payment collection, reconciliation and refunds. Read the engineering note.">
-  </picture></a><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/desk-2c5a8ea8-dark.svg">
+    <img width="100%" src="./assets/desk-dc0ba293-light.svg" alt="RavDesk — WhatsApp CRM for international sales teams.">
+  </picture><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ravpay-1b77ff2d-dark.svg">
+    <img width="100%" src="./assets/ravpay-bd902da5-light.svg" alt="RavPay — Payment collection, reconciliation and refunds.">
+  </picture><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-dark.svg">
     <img width="100%" src="./assets/upstream-light.svg" alt="30 of my pull requests were merged upstream in 2026 through December 30.">
